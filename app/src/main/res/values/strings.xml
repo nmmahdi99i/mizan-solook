@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">میزان سلوک</string>
+    <string name="biometric_prompt_title">ورود به دفترچه خصوصی</string>
+    <string name="biometric_prompt_subtitle">برای مشاهده یادداشت‌ها هویت خود را تأیید کنید</string>
+    <string name="biometric_prompt_negative">ورود با رمز عددی</string>
+</resources>

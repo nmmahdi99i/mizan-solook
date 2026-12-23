@@ -1,0 +1,16 @@
+[
+  { "id": "tehran", "nameFa": "تهران", "latitude": 35.6892, "longitude": 51.3890, "tzOffsetHours": 3.5 },
+  { "id": "borujerd", "nameFa": "بروجرد", "latitude": 33.8973, "longitude": 48.7516, "tzOffsetHours": 3.5 },
+  { "id": "qom", "nameFa": "قم", "latitude": 34.6416, "longitude": 50.8746, "tzOffsetHours": 3.5 },
+  { "id": "mashhad", "nameFa": "مشهد", "latitude": 36.2605, "longitude": 59.6168, "tzOffsetHours": 3.5 },
+  { "id": "isfahan", "nameFa": "اصفهان", "latitude": 32.6539, "longitude": 51.6660, "tzOffsetHours": 3.5 },
+  { "id": "shiraz", "nameFa": "شیراز", "latitude": 29.5918, "longitude": 52.5837, "tzOffsetHours": 3.5 },
+  { "id": "tabriz", "nameFa": "تبریز", "latitude": 38.0962, "longitude": 46.2738, "tzOffsetHours": 3.5 },
+  { "id": "ahvaz", "nameFa": "اهواز", "latitude": 31.3183, "longitude": 48.6706, "tzOffsetHours": 3.5 },
+  { "id": "rasht", "nameFa": "رشت", "latitude": 37.2808, "longitude": 49.5832, "tzOffsetHours": 3.5 },
+  { "id": "kerman", "nameFa": "کرمان", "latitude": 30.2839, "longitude": 57.0834, "tzOffsetHours": 3.5 },
+  { "id": "yazd", "nameFa": "یزد", "latitude": 31.8974, "longitude": 54.3569, "tzOffsetHours": 3.5 },
+  { "id": "karaj", "nameFa": "کرج", "latitude": 35.8400, "longitude": 50.9391, "tzOffsetHours": 3.5 },
+  { "id": "hamedan", "nameFa": "همدان", "latitude": 34.7989, "longitude": 48.5150, "tzOffsetHours": 3.5 },
+  { "id": "khorramabad", "nameFa": "خرم‌آباد", "latitude": 33.4878, "longitude": 48.3558, "tzOffsetHours": 3.5 }
+]

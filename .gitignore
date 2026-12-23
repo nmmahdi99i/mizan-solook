@@ -1,0 +1,23 @@
+# Release signing & secrets (NEVER commit)
+*.jks
+*.keystore
+KEYSTORE_SECRETS.txt
+
+# Raw prompt batches & specs
+batch*
+SPEC*.md
+
+# Gradle & build outputs
+.gradle/
+build/
+app/build/
+release-output/
+
+# IDE & local config
+.idea/
+*.iml
+local.properties
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
